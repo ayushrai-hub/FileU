@@ -16,6 +16,8 @@ A **production-ready, safety-first** file organization system for Windows, macOS
 - Python 3.10 or higher
 - No external dependencies (uses only Python standard library)
 
+**Windows Users:** See [WINDOWS_USAGE.md](WINDOWS_USAGE.md) for detailed Windows-specific instructions including cross-drive operations (C:, D:, etc.).
+
 ## 🚀 Installation
 
 1. Clone or download this repository
