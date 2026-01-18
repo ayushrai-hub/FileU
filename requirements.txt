@@ -1,0 +1,20 @@
+# Safe File Organizer - Requirements
+# Python 3.10+
+
+# No external dependencies required - uses only Python standard library
+# All dependencies are built-in Python modules
+
+# Required Python modules (all built-in):
+# - pathlib
+# - shutil
+# - hashlib
+# - logging
+# - json
+# - mimetypes
+# - argparse
+# - dataclasses (Python 3.7+)
+# - typing
+
+# For development/testing (optional):
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
